@@ -1,0 +1,37 @@
+{
+    "data": [
+        {
+            "id": 1,
+            "name": "3D Soft Curves",
+            "price": "85",
+            "img": "images/Rectangle 11.png",
+            "author-img": "images/Ellipse 3.png",
+            "author-name": "Esther Howard"
+        },
+        {
+            "id": 2,
+            "name": "The mystery of the",
+            "price": "24",
+            "img": "images-2/rehdcsdbcadc.png",
+            "author-img": "images-2/Ellipse 3.png",
+            "author-name": "Jenny Wilson"
+        },
+        {
+            "id": 3,
+            "name": "Pink Cloud 🌥",
+            "price": "30",
+            "img": "images-2/Rectangle 11.png",
+            "author-img": "images-2/gfhdyrhd.png",
+            "author-name": "Floyd Miles"
+        },
+        {
+            "id": 4,
+            "name": "3D Ethereum",
+            "price": "12",
+            "img": "images-2/gdhfyhfsdkvvmv.png",
+            "author-img": "images-2/gfhdrtgdtegs.png",
+            "author-name": "Jane Cooper"
+        }
+
+    ]
+}
